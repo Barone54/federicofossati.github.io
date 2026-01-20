@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up Page</title>
+  <link rel="stylesheet" href="css/stylelogin.css">
+  <meta name="description" content="cosmocraft login" />
+  <meta name="author" content="Najlaa Channab" />
+<link rel="icon" type="image/jpg" href="img/schrodingerscat.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+</head>
+<body>
+  <img id="sign" src="img/schrodingerscat.png" alt="cosmocraft">
+  <nav class="navbar">
+      <ul>
+        <li><a href="aboutus.html">about us</a></li>
+        <li>
+          <div class="dropdown">
+            <p>profile</p>
+            <div class="content">
+              <a href="login.html">login</a>
+              <a href="profile.html">view profile</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="game.html">game</a></li>
+        <li><a href="homepage.html">home</a></li>
+      </ul>
+  </nav>
+
+<div class="login-container">
+  <h2>Sign up to Cosmocraft</h2>
+    <form action="/submit-form" method="POST" enctype="multipart/form-data">
+
+      <div class="input-box">
+        <label for="email">E-mail</label>
+        <input type="text" id="email" name="email" required>
+      </div>
+
+      <div class="input-box">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required>
+      </div>
+
+      <div class="input-box">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+
+      <div class="input-box">
+        <label for="password">Confirm password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+
+      <div class="input-box">
+        <label for="profile_image">Profile image</label>
+        <input
+          type="file"
+          id="profile_image"
+          name="profile_image"
+          accept="image/*"
+        >
+      </div>
+
+      <button type="submit">Sign up</button>
+
+      <p>Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+</div>
+
+</body>
+</html>
+
+
